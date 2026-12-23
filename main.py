@@ -2,9 +2,12 @@
 
 import os
 
-ENTRY = (
-    "Sorry I'm late — I set three alarms, and all three formed a union "
-    "and negotiated a later start."
+# Three alarms, one union, zero punctuality: the excuse in one line.
+ENTRY = " ".join(
+    [
+        "Sorry I'm late — I set three alarms, and all three formed",
+        "a union and negotiated a later start.",
+    ]
 )
 
 
